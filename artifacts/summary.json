@@ -1,0 +1,29 @@
+{
+  "seed": 20261130,
+  "activities_sampled": 30,
+  "interactions_sampled": 108,
+  "activity_fields_checked": 120,
+  "interaction_fields_checked": 508,
+  "activity_field_mismatch": 5,
+  "interaction_field_mismatch": 24,
+  "issues_total": 59,
+  "issues_by_reason": {
+    "字段值不一致": 21,
+    "记录缺失": 8,
+    "映射缺失": 3,
+    "字段截断": 5,
+    "时区偏移": 12,
+    "去重合并": 8,
+    "关联丢失": 2
+  },
+  "health_score": {
+    "source_full": 545,
+    "migrated_full": 517,
+    "migrated_90d": 236,
+    "uses_history_ok": true,
+    "lost_interactions": 8,
+    "lost_weight": 28,
+    "expected_migrated_full": 517,
+    "companies_with_diff": 6
+  }
+}
