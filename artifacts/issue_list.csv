@@ -1,0 +1,60 @@
+﻿序号,原因分类,对象,记录ID,字段,迁移前,迁移后
+1,字段值不一致,activity,ACT-2024003,type,SALON,
+2,字段值不一致,activity,ACT-2024009,type,SALON,
+3,字段值不一致,activity,ACT-2024013,type,SALON,
+4,字段值不一致,activity,ACT-2024020,checkin_count,106,0
+5,字段值不一致,activity,ACT-2024024,checkin_count,123,0
+6,字段值不一致,interaction,INT-0021,contact,联系人-华东-C明,联系人-华东
+7,字段值不一致,interaction,INT-0024,happened_at,2026-09-13T19:51:00+08:00,2026-09-13T11:51:00+08:00
+8,字段值不一致,interaction,INT-0037,happened_at,2024-02-02T13:42:00+08:00,2024-02-02T05:42:00+08:00
+9,字段值不一致,interaction,INT-0041,contact,联系人-华东-G明,联系人-华东
+10,字段值不一致,interaction,INT-0045,contact,联系人-华东-H明,联系人-华东
+11,字段值不一致,interaction,INT-0046,happened_at,2024-05-13T17:30:00+08:00,2024-05-13T09:30:00+08:00
+12,字段值不一致,interaction,INT-0049,happened_at,2026-09-28T16:07:00+08:00,2026-09-28T08:07:00+08:00
+13,字段值不一致,interaction,INT-0052,happened_at,2024-07-09T17:19:00+08:00,2024-07-09T09:19:00+08:00
+14,字段值不一致,interaction,INT-0067,happened_at,2026-11-09T10:02:00+08:00,2026-11-09T02:02:00+08:00
+15,字段值不一致,interaction,INT-0074,contact,联系人-华东-G明,联系人-华东
+16,字段值不一致,interaction,INT-0085,contact,联系人-华东-G明,联系人-华东
+17,字段值不一致,interaction,INT-0085,happened_at,2026-11-06T11:46:00+08:00,2026-11-06T03:46:00+08:00
+18,字段值不一致,interaction,INT-0090,happened_at,2024-05-31T18:21:00+08:00,2024-05-31T10:21:00+08:00
+19,字段值不一致,interaction,INT-0096,happened_at,2026-11-14T16:22:00+08:00,2026-11-14T08:22:00+08:00
+20,字段值不一致,interaction,INT-0097,happened_at,2024-11-17T16:11:00+08:00,2024-11-17T08:11:00+08:00
+21,字段值不一致,interaction,INT-0099,happened_at,2024-06-15T13:57:00+08:00,2024-06-15T05:57:00+08:00
+22,记录缺失,interaction,INT-0101,row,1 条,缺失
+23,记录缺失,interaction,INT-0102,row,1 条,缺失
+24,记录缺失,interaction,INT-0103,row,1 条,缺失
+25,记录缺失,interaction,INT-0104,row,1 条,缺失
+26,记录缺失,interaction,INT-0105,row,1 条,缺失
+27,记录缺失,interaction,INT-0106,row,1 条,缺失
+28,记录缺失,interaction,INT-0107,row,1 条,缺失
+29,记录缺失,interaction,INT-0108,row,1 条,缺失
+30,映射缺失,activity,ACT-2024003,type,SALON,
+31,映射缺失,activity,ACT-2024009,type,SALON,
+32,映射缺失,activity,ACT-2024013,type,SALON,
+33,字段截断,interaction,INT-0021,contact,联系人-华东-C明,联系人-华东
+34,字段截断,interaction,INT-0041,contact,联系人-华东-G明,联系人-华东
+35,字段截断,interaction,INT-0045,contact,联系人-华东-H明,联系人-华东
+36,字段截断,interaction,INT-0074,contact,联系人-华东-G明,联系人-华东
+37,字段截断,interaction,INT-0085,contact,联系人-华东-G明,联系人-华东
+38,时区偏移,interaction,INT-0024,happened_at,2026-09-13T19:51:00+08:00,2026-09-13T11:51:00+08:00
+39,时区偏移,interaction,INT-0037,happened_at,2024-02-02T13:42:00+08:00,2024-02-02T05:42:00+08:00
+40,时区偏移,interaction,INT-0046,happened_at,2024-05-13T17:30:00+08:00,2024-05-13T09:30:00+08:00
+41,时区偏移,interaction,INT-0049,happened_at,2026-09-28T16:07:00+08:00,2026-09-28T08:07:00+08:00
+42,时区偏移,interaction,INT-0052,happened_at,2024-07-09T17:19:00+08:00,2024-07-09T09:19:00+08:00
+43,时区偏移,interaction,INT-0067,happened_at,2026-11-09T10:02:00+08:00,2026-11-09T02:02:00+08:00
+44,时区偏移,interaction,INT-0085,happened_at,2026-11-06T11:46:00+08:00,2026-11-06T03:46:00+08:00
+45,时区偏移,interaction,INT-0090,happened_at,2024-05-31T18:21:00+08:00,2024-05-31T10:21:00+08:00
+46,时区偏移,interaction,INT-0096,happened_at,2026-11-14T16:22:00+08:00,2026-11-14T08:22:00+08:00
+47,时区偏移,interaction,INT-0097,happened_at,2024-11-17T16:11:00+08:00,2024-11-17T08:11:00+08:00
+48,时区偏移,interaction,INT-0099,happened_at,2024-06-15T13:57:00+08:00,2024-06-15T05:57:00+08:00
+49,时区偏移,interaction,INT-0106,happened_at,2026-09-06T14:53:00+08:00,2026-09-06T06:53:00+08:00
+50,去重合并,interaction,INT-0101,row,1 条独立记录,被并入 INT-0001
+51,去重合并,interaction,INT-0102,row,1 条独立记录,被并入 INT-0004
+52,去重合并,interaction,INT-0103,row,1 条独立记录,被并入 INT-0007
+53,去重合并,interaction,INT-0104,row,1 条独立记录,被并入 INT-0010
+54,去重合并,interaction,INT-0105,row,1 条独立记录,被并入 INT-0013
+55,去重合并,interaction,INT-0106,row,1 条独立记录,被并入 INT-0016
+56,去重合并,interaction,INT-0107,row,1 条独立记录,被并入 INT-0019
+57,去重合并,interaction,INT-0108,row,1 条独立记录,被并入 INT-0022
+58,关联丢失,activity,ACT-2024020,checkin_count,106,0
+59,关联丢失,activity,ACT-2024024,checkin_count,123,0
